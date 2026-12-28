@@ -5,7 +5,8 @@
 <h1 align="center">Psibook</h1>
 
 <p align="center">
-  A agenda, as fichas e o fechamento do mês de uma psicóloga num caderno só.
+  A agenda, as fichas e o fechamento do mês de uma psicóloga num caderno só.<br />
+  <a href="https://psibook-app.vercel.app"><strong>psibook-app.vercel.app</strong></a>
 </p>
 
 <p align="center">
@@ -18,7 +19,7 @@ aconteceu, confirmar o dia seguinte e, no fim do mês, cobrar todo mundo. No Psi
 no mesmo lugar.
 
 Este repositório é a vitrine do projeto: telas, funcionalidades e como o sistema foi pensado.
-O código é privado. É uma demonstração, com uma clínica fictícia.
+O código é privado. O link acima abre uma demonstração sem cadastro, com uma clínica fictícia.
 
 ## Do primeiro contato ao recibo
 
@@ -88,6 +89,7 @@ abrir o mesmo espaço em outro aparelho.
 - Tailwind CSS, com componentes do React Bits adaptados à identidade do projeto
 - Criptografia no navegador com Web Crypto (AES-GCM)
 - Supabase (Postgres), com área e usuário próprios
+- Hospedado na Vercel, com servidor e banco em São Paulo
 
 Todas as telas acima usam dados de exemplo.
 
