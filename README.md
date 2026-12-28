@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  <img src="telas/entrada.png" width="860" alt="Entrada do Psibook com a página do dia de um caderno, com o que retomar grifado" />
+</p>
+
+<p align="center">
   <img src="telas/hoje.png" width="860" alt="Tela Hoje do Psibook com as sessões do dia, o que retomar com cada pessoa e os números da semana" />
 </p>
 
